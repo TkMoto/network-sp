@@ -7,11 +7,13 @@
 ## 記事
 
 - [ルーターの仕組み](https://tkmoto.github.io/network-sp/router.html)
+- [PoE / PoE+ / PoE++](https://tkmoto.github.io/network-sp/poe.html)
 
 ## ファイル構成
 
 - `index.html`：トップページ
 - `router.html`：記事「ルーターの仕組み」
+- `poe.html`：記事「PoE / PoE+ / PoE++」
 - `style.css`：サイト全体の見た目（色・余白・カード・図など）
 - `template.html`：新しい記事を作るときのひな形
 
