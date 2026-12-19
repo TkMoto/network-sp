@@ -11,6 +11,7 @@ GitHub Pages標準のJekyllで、Markdown記事をHTMLへ自動変換してい�
 ### 第1章 ネットワーク基礎とOSI参照モデル
 
 - [ネットワークとは](https://tkmoto.github.io/network-sp/network.html)
+- [ネットワークストレージ](https://tkmoto.github.io/network-sp/storage.html)
 
 ### 第3章 Ethernet LAN
 
@@ -21,6 +22,7 @@ GitHub Pages標準のJekyllで、Markdown記事をHTMLへ自動変換してい�
 
 - `index.md`：トップページ
 - `network.md`：記事「ネットワークとは」
+- `storage.md`：記事「ネットワークストレージ」
 - `router.md`：記事「ルーターの仕組み」
 - `poe.md`：記事「PoE / PoE+ / PoE++」
 - `_layouts/article.html`：記事ページの共通レイアウト

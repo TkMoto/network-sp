@@ -28,6 +28,13 @@ title: トップページ
         <p>コンピュータ同士をつなぐ意味と、LAN・WAN・インターネット・イントラネットの違いを整理します。</p>
         <div class="meta"><a href="network.html">読む →</a></div>
       </article>
+      <article class="card">
+        <span class="status">公開中</span>
+        <div class="icon">🗄️</div>
+        <h3>ネットワークストレージ</h3>
+        <p>DAS・NAS・SANの違いと、ファイル共有とストレージ共有の考え方を整理します。</p>
+        <div class="meta"><a href="storage.html">読む →</a></div>
+      </article>
     </div>
 
     <h3>第3章 Ethernet LAN</h3>
