@@ -1,14 +1,13 @@
-# ネスペイージス
+# ネットワークスペシャリスト
 
-ネットワークスペシャリストの勉強内容を、少しずつ自分の言葉でまとめるWEBサイトです。
+ネットワークスペシャリストの勉強内容を、1テーマずつ図と自分の言葉でまとめるWEBサイトです。
 
-## 最初のページ
+公開URL: https://tkmoto.github.io/network-sp/
 
-- ルーターの仕組み（`index.html`）
+## 記事
 
-## 公開方法（GitHub Pages）
+- [ルーターの仕組み](https://tkmoto.github.io/network-sp/router.html)
 
-1. GitHubに公開リポジトリを作成する（例：`nesupe-aegis`）
-2. このフォルダの中身をリポジトリのルートに置く
-3. リポジトリの Settings → Pages で、Branch を `main` / `(root)` に設定する
-4. 表示されたURLで公開ページを確認する
+## 公開方法
+
+GitHub Pages（Branch: `main` / `(root)`）で公開しています。

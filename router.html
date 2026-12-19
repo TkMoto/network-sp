@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ルーターの仕組み | ネットワークスペシャリスト</title>
+<meta name="description" content="異なるネットワークへパケットを届けるルーターの動作を、IPアドレスとMACアドレスの変化から学びます。">
+<style>
+  :root{
+    --ink:#14213d; --muted:#5d6d87; --blue:#2563eb; --blue-dark:#1d4ed8;
+    --sky:#eaf2ff; --teal:#0ea5a4; --teal-bg:#ecfdf9; --line:#d9e4f3;
+    --bg:#f4f8ff; --card:#ffffff; --shadow:0 18px 45px rgba(37,99,235,.10);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;color:var(--ink);background:
+    radial-gradient(circle at 15% 0%,rgba(37,99,235,.16),transparent 34rem),
+    radial-gradient(circle at 90% 12%,rgba(14,165,164,.14),transparent 30rem),
+    var(--bg);
+    font-family:system-ui,-apple-system,BlinkMacSystemFont,"Hiragino Sans","Noto Sans JP",sans-serif;
+    line-height:1.8; -webkit-font-smoothing:antialiased}
+  a{color:var(--blue-dark)}
+  .topbar{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(244,248,255,.82);border-bottom:1px solid rgba(217,228,243,.8)}
+  .topbar-inner{max-width:960px;margin:auto;padding:12px 20px;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .brand{font-weight:900;letter-spacing:.04em}.brand span{color:var(--blue)}
+  .chapter{color:var(--muted);font-size:.88rem;font-weight:700}
+  main{max-width:960px;margin:0 auto;padding:54px 20px 72px}
+  .hero{padding:18px 0 8px}
+  .kicker{display:inline-flex;align-items:center;gap:8px;color:var(--blue-dark);background:var(--sky);border:1px solid #c9dcff;padding:5px 12px;border-radius:999px;font-size:.84rem;font-weight:800;letter-spacing:.06em}
+  h1{font-size:clamp(2.5rem,7vw,4.4rem);line-height:1.08;letter-spacing:-.04em;margin:20px 0 16px}
+  .lead{font-size:clamp(1.02rem,2.4vw,1.18rem);color:var(--muted);max-width:44em;margin:0}
+  .keyline{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+  .key{background:rgba(255,255,255,.78);border:1px solid var(--line);border-radius:18px;padding:18px 20px}
+  .key strong{display:block;font-size:1.05rem}.key span{color:var(--muted)}
+  section{background:var(--card);border:1px solid var(--line);border-radius:26px;padding:30px;margin-top:24px;box-shadow:var(--shadow)}
+  .section-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+  .num{flex:0 0 auto;width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--blue);color:#fff;font-weight:900}
+  h2{font-size:clamp(1.35rem,3vw,1.7rem);line-height:1.3;margin:0;letter-spacing:-.02em}
+  p{margin:.7em 0}
+  .diagram{display:grid;grid-template-columns:1fr 54px 1.3fr 54px 1fr;align-items:stretch;gap:10px;margin:26px 0 18px;text-align:center}
+  .node{border:1.5px solid #c9dcff;background:linear-gradient(180deg,#fff,var(--sky));border-radius:20px;padding:22px 12px;display:flex;flex-direction:column;justify-content:center}
+  .node .icon{font-size:1.7rem;line-height:1;margin-bottom:8px}
+  .node strong{font-size:1.08rem}.node small{color:var(--muted);font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.82rem;overflow-wrap:anywhere}
+  .router{border-color:#8fe3dc;background:linear-gradient(180deg,#fff,var(--teal-bg))}
+  .arrow{display:grid;place-items:center;color:var(--blue);font-size:1.8rem;font-weight:900}
+  .network-labels{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:64px;text-align:center;color:var(--muted);font-size:.88rem;font-weight:700}
+  ol.steps{list-style:none;counter-reset:step;padding:0;margin:18px 0 0;display:grid;gap:12px}
+  ol.steps li{counter-increment:step;position:relative;padding:16px 18px 16px 62px;border:1px solid var(--line);border-radius:18px;background:#fbfdff}
+  ol.steps li::before{content:counter(step);position:absolute;left:16px;top:16px;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:var(--sky);color:var(--blue-dark);font-weight:900}
+  ol.steps strong{display:block;line-height:1.45}
+  .table-wrap{overflow-x:auto;margin-top:16px;border:1px solid var(--line);border-radius:16px}
+  table{width:100%;border-collapse:collapse;min-width:560px;background:#fff}
+  th,td{padding:12px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:var(--sky);font-size:.92rem} tr:last-child td{border-bottom:0}
+  td:first-child{font-weight:800;white-space:nowrap}
+  .same{color:var(--teal);font-weight:800}.change{color:var(--blue-dark);font-weight:800}
+  .point{margin-top:18px;border-left:6px solid var(--teal);background:var(--teal-bg);padding:16px 20px;border-radius:0 16px 16px 0}
+  .compare{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:16px}
+  .compare-card{border:1px solid var(--line);border-radius:18px;padding:20px;background:#fbfdff}
+  .compare-card h3{margin:0 0 6px}.compare-card p{color:var(--muted);margin:0}
+  .tag{display:inline-block;padding:2px 9px;border-radius:999px;background:var(--sky);color:var(--blue-dark);font-size:.8rem;font-weight:800;margin-bottom:10px}
+  details{border:1px solid var(--line);border-radius:16px;padding:16px 18px;margin-top:12px;background:#fbfdff}
+  summary{cursor:pointer;font-weight:800;line-height:1.55}
+  details p{color:var(--muted);margin-bottom:0}
+  footer{color:var(--muted);text-align:center;padding:34px 20px 8px;font-size:.92rem}
+  @media(max-width:720px){
+    main{padding-top:34px} section{padding:22px 18px;border-radius:22px}
+    .keyline,.compare{grid-template-columns:1fr}
+    .diagram{grid-template-columns:1fr;gap:8px}.arrow{transform:rotate(90deg);min-height:38px}
+    .network-labels{display:none}.chapter{display:none}
+  }
+</style>
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><a href="./index.html" style="color:inherit;text-decoration:none">ネットワーク<span>スペシャリスト</span></a></div>
+    <div class="chapter">Ethernet LAN</div>
+  </div>
+</header>
+
+<main>
+  <div class="hero">
+    <div class="kicker">ネットワークの基礎</div>
+    <h1>ルーターの仕組み</h1>
+    <p class="lead">ルーターは、異なるネットワーク同士をつなぎ、宛先IPアドレスを見て「次にどこへ渡すか」を決める機器です。</p>
+    <div class="keyline">
+      <div class="key"><strong>IPアドレスは変わらない</strong><span>最終目的地を表すため、途中で書き換えられません。</span></div>
+      <div class="key"><strong>MACアドレスは変わる</strong><span>次に渡す相手を表すため、区間ごとに書き換わります。</span></div>
+    </div>
+  </div>
+
+  <section id="overview">
+    <div class="section-head"><div class="num">1</div><h2>まずは全体像</h2></div>
+    <div class="diagram" aria-label="ホストAからルーターを経由してホストBへ通信する図">
+      <div class="node"><div class="icon">💻</div><strong>ホストA</strong><small>192.168.1.10</small></div>
+      <div class="arrow">→</div>
+      <div class="node router"><div class="icon">🛜</div><strong>ルーター</strong><small>192.168.1.254<br>192.168.2.254</small></div>
+      <div class="arrow">→</div>
+      <div class="node"><div class="icon">💻</div><strong>ホストB</strong><small>192.168.2.10</small></div>
+    </div>
+    <div class="network-labels"><span>192.168.1.0/24</span><span>ネットワークの境界</span><span>192.168.2.0/24</span></div>
+    <p>ホストAとホストBはネットワークアドレスが違うため、同じLAN内では直接届きません。そこでAは、出口であるデフォルトゲートウェイ、つまりルーターへパケットを渡します。</p>
+  </section>
+
+  <section id="flow">
+    <div class="section-head"><div class="num">2</div><h2>パケットが届くまでの流れ</h2></div>
+    <ol class="steps">
+      <li><strong>同じネットワークかどうか判断する</strong>Aは自分のIPアドレスとサブネットマスクから、Bが別ネットワークにいると判断します。</li>
+      <li><strong>ゲートウェイのMACアドレスを調べる</strong>Ethernetで送るには宛先MACアドレスが必要です。AはARPでルーターのMACアドレスを問い合わせます。</li>
+      <li><strong>ルーターへ渡す</strong>宛先IPはBのまま、宛先MACはルーターにしてフレームを送ります。</li>
+      <li><strong>ルーティングテーブルを見る</strong>ルーターは宛先IPを確認し、どのインターフェースから出すべきか決めます。</li>
+      <li><strong>次の宛先MACを調べる</strong>出力先のネットワークで、必要ならARPを使ってBのMACアドレスを調べます。</li>
+      <li><strong>MACアドレスを書き換えて転送する</strong>送信元MACはルーターの出力インターフェース、宛先MACはBに変わります。</li>
+    </ol>
+  </section>
+
+  <section id="addresses">
+    <div class="section-head"><div class="num">3</div><h2>何が変わって、何が変わらない？</h2></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>項目</th><th>A → ルーター</th><th>ルーター → B</th><th>変化</th></tr></thead>
+        <tbody>
+          <tr><td>送信元IP</td><td>192.168.1.10</td><td>192.168.1.10</td><td class="same">変わらない</td></tr>
+          <tr><td>宛先IP</td><td>192.168.2.10</td><td>192.168.2.10</td><td class="same">変わらない</td></tr>
+          <tr><td>送信元MAC</td><td>ホストA</td><td>ルーター</td><td class="change">変わる</td></tr>
+          <tr><td>宛先MAC</td><td>ルーター</td><td>ホストB</td><td class="change">変わる</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="point"><strong>覚え方：</strong>IPアドレスは「最終目的地」、MACアドレスは「次に渡す相手」を表します。</p>
+  </section>
+
+  <section id="routing-table">
+    <div class="section-head"><div class="num">4</div><h2>ルーティングテーブルの見方</h2></div>
+    <p>ルーターは、宛先ネットワークごとに「どの出口から出すか」を表で持っています。今回の例では、192.168.2.0/24宛てのパケットをホストB側のインターフェースから出します。</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>宛先ネットワーク</th><th>出力先</th><th>意味</th></tr></thead>
+        <tbody>
+          <tr><td>192.168.1.0/24</td><td>ホストA側</td><td>Aがいるネットワーク</td></tr>
+          <tr><td>192.168.2.0/24</td><td>ホストB側</td><td>Bがいるネットワーク</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="switch">
+    <div class="section-head"><div class="num">5</div><h2>スイッチとの違い</h2></div>
+    <div class="compare">
+      <div class="compare-card">
+        <span class="tag">L2スイッチ</span>
+        <h3>MACアドレスで届ける</h3>
+        <p>主にMACアドレスを見て、同じLANの中でフレームを届けます。</p>
+      </div>
+      <div class="compare-card">
+        <span class="tag">ルーター</span>
+        <h3>IPアドレスで道を選ぶ</h3>
+        <p>IPアドレスを見て、異なるネットワークへパケットを転送します。</p>
+      </div>
+    </div>
+    <p>実際の製品では、L3スイッチのように両方の役割を持つ機器もあります。まずはこの違いを押さえると整理しやすくなります。</p>
+  </section>
+
+  <section id="quiz">
+    <div class="section-head"><div class="num">6</div><h2>確認問題</h2></div>
+    <details><summary>1. 別ネットワークの相手へ送るとき、ホストは最初に誰へパケットを渡しますか？</summary><p>デフォルトゲートウェイであるルーターへ渡します。</p></details>
+    <details><summary>2. ルーターを通過するとき、宛先IPアドレスは変わりますか？</summary><p>通常は変わりません。変わるのは、区間ごとの送信元・宛先MACアドレスです。</p></details>
+    <details><summary>3. ルーターは何を見て出力先を決めますか？</summary><p>宛先IPアドレスとルーティングテーブルを見て決めます。</p></details>
+  </section>
+
+  <footer>ネットワークスペシャリスト｜少しずつ、自分の言葉で。</footer>
+</main>
+</body>
+</html>
