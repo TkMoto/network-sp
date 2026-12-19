@@ -12,6 +12,8 @@
   - DAS・NAS・SANの違いと、ファイル共有・ストレージ共有の考え方
 - [ネットワークトポロジー](topology.html)
   - バス型・スター型・リング型・メッシュ型のつながり方と弱点
+- [プロトコル](protocol.html)
+  - 通信の約束ごとと、HTTP・TCP・IP・Ethernetの役割分担
 
 ## 第3章 Ethernet LAN
 
