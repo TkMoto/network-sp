@@ -14,6 +14,7 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [ネットワークストレージ](https://tkmoto.github.io/network-sp/storage.html)
 - [ネットワークトポロジー](https://tkmoto.github.io/network-sp/topology.html)
 - [プロトコル](https://tkmoto.github.io/network-sp/protocol.html)
+- [OSI参照モデル](https://tkmoto.github.io/network-sp/osi.html)
 
 ### 第3章 Ethernet LAN
 
@@ -29,6 +30,7 @@ network.md    ネットワークとは
 storage.md    ネットワークストレージ
 topology.md   ネットワークトポロジー
 protocol.md   プロトコル
+osi.md        OSI参照モデル
 router.md     ルーターの仕組み
 poe.md        PoE / PoE+ / PoE++
 template.md   新しい記事のひな形

@@ -14,6 +14,8 @@
   - バス型・スター型・リング型・メッシュ型のつながり方と弱点
 - [プロトコル](protocol.html)
   - 通信の約束ごとと、HTTP・TCP・IP・Ethernetの役割分担
+- [OSI参照モデル](osi.html)
+  - 通信を7階層に分ける考え方、カプセル化、PDU
 
 ## 第3章 Ethernet LAN
 
