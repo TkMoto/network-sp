@@ -17,11 +17,11 @@ key2_text: "専用ネットワークで高速に接続します。"
 ストレージの接続形態は、大きく**DAS・NAS・SAN**の3種類です。このうち、ネットワーク越しに利用するNASとSANで使われるストレージを、まとめて**ネットワークストレージ**と呼びます。
 
   <div class="diagram" aria-label="サーバとストレージの接続形態の図">
-    <div class="node"><div class="icon">🖥️</div><strong>サーバ</strong><small>データを使う側</small></div>
-    <div class="arrow">↔</div>
-    <div class="node router"><div class="icon">🌐</div><strong>ネットワーク</strong><small>LAN / 専用ネットワーク</small></div>
-    <div class="arrow">↔</div>
-    <div class="node"><div class="icon">🗄️</div><strong>ストレージ</strong><small>データを保存する側</small></div>
+  <div class="node"><div class="icon">🖥️</div><strong>サーバ</strong><small>データを使う側</small></div>
+  <div class="arrow">↔</div>
+  <div class="node router"><div class="icon">🌐</div><strong>ネットワーク</strong><small>LAN / 専用ネットワーク</small></div>
+  <div class="arrow">↔</div>
+  <div class="node"><div class="icon">🗄️</div><strong>ストレージ</strong><small>データを保存する側</small></div>
   </div>
 </section>
 
@@ -53,14 +53,14 @@ USBでつなぐ外付けHDDとは違い、ネットワーク上の複数の機�
   <div class="section-head"><div class="num">5</div><h2>3つを比べる</h2></div>
 
   <div class="table-wrap">
-    <table>
-      <thead><tr><th>形態</th><th>接続方法</th><th>共有の単位</th><th>特徴</th></tr></thead>
-      <tbody>
-        <tr><td>DAS</td><td>サーバへ直接接続</td><td>共有しない</td><td>シンプルだが、ほかのサーバと分け合えない</td></tr>
-        <tr><td>NAS</td><td>LANへ接続</td><td>ファイル</td><td>ファイルサーバとして手軽に共有できる</td></tr>
-        <tr><td>SAN</td><td>ストレージ専用ネットワーク</td><td>ストレージ装置そのもの</td><td>高速で幅広い用途に対応するが、高コスト</td></tr>
-      </tbody>
-    </table>
+  <table>
+  <thead><tr><th>形態</th><th>接続方法</th><th>共有の単位</th><th>特徴</th></tr></thead>
+  <tbody>
+  <tr><td>DAS</td><td>サーバへ直接接続</td><td>共有しない</td><td>シンプルだが、ほかのサーバと分け合えない</td></tr>
+  <tr><td>NAS</td><td>LANへ接続</td><td>ファイル</td><td>ファイルサーバとして手軽に共有できる</td></tr>
+  <tr><td>SAN</td><td>ストレージ専用ネットワーク</td><td>ストレージ装置そのもの</td><td>高速で幅広い用途に対応するが、高コスト</td></tr>
+  </tbody>
+  </table>
   </div>
 
   <p class="point"><strong>覚え方：</strong>NASは「ファイルを共有」、SANは「ストレージ自体を共有」です。ここが一番の違いです。</p>
