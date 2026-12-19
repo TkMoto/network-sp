@@ -1,8 +1,7 @@
 title: ネットワークスペシャリスト
-description: ネットワークスペシャリストの勉強内容を、1テーマずつ図と自分の言葉でまとめる学習サイトです。
+description: ネットワークスペシャリストの勉強内容を、1テーマずつ自分の言葉でまとめる学習サイトです。
 lang: ja
-markdown: kramdown
-permalink: /:basename.html
+theme: jekyll-theme-minimal
 exclude:
   - README.md
   - template.md

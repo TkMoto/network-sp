@@ -1,26 +1,40 @@
----
-layout: article
-title: "記事タイトル"
-description: "記事の内容を一文で書きます。"
-chapter: "第○章 章の名前"
-kicker: "カテゴリ名"
-lead: "この記事で分かることを、最初に短く書きます。"
-key1_title: "ポイント1"
-key1_text: "大事なことを一文で。"
-key2_title: "ポイント2"
-key2_text: "大事なことを一文で。"
----
+# 記事タイトル
 
-<section markdown="1">
-  <div class="section-head"><div class="num">1</div><h2>まずは全体像</h2></div>
+この記事で分かることを、最初に短く書きます。
+
+[トップページへ戻る](./)
+
+## まずは全体像
 
 ここに本文をMarkdownで書きます。**太字**や `コマンド` も使えます。
 
-</section>
+```text
+機器A -> 機器B -> 機器C
+```
 
-<section markdown="1">
-  <div class="section-head"><div class="num">2</div><h2>確認問題</h2></div>
-  <details><summary>1. 質問を書きますか？</summary><p>答えを書きます。</p></details>
-  <details><summary>2. 質問を書きますか？</summary><p>答えを書きます。</p></details>
-  <details><summary>3. 質問を書きますか？</summary><p>答えを書きます。</p></details>
-</section>
+## 仕組みの流れ
+
+1. **手順の見出し**
+   - 手順の説明を書きます。
+2. **手順の見出し**
+   - 手順の説明を書きます。
+
+## 比較
+
+| 項目 | A | B |
+| --- | --- | --- |
+| 違い | 説明 | 説明 |
+
+> **覚え方：** 大事なポイントを一文で書きます。
+
+## 確認問題
+
+1. 質問を書きますか？
+2. 質問を書きますか？
+3. 質問を書きますか？
+
+### 答え
+
+1. 答えを書きます。
+2. 答えを書きます。
+3. 答えを書きます。
