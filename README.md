@@ -4,6 +4,8 @@
 
 公開URL: https://tkmoto.github.io/network-sp/
 
+GitHub Pages標準のJekyllで、Markdown記事をHTMLへ自動変換しています。
+
 ## 記事
 
 ### 第1章 ネットワーク基礎とOSI参照モデル
@@ -17,22 +19,24 @@
 
 ## ファイル構成
 
-- `index.html`：トップページ
-- `network.html`：記事「ネットワークとは」
-- `router.html`：記事「ルーターの仕組み」
-- `poe.html`：記事「PoE / PoE+ / PoE++」
-- `style.css`：サイト全体の見た目（色・余白・カード・図など）
-- `template.html`：新しい記事を作るときのひな形
+- `index.md`：トップページ
+- `network.md`：記事「ネットワークとは」
+- `router.md`：記事「ルーターの仕組み」
+- `poe.md`：記事「PoE / PoE+ / PoE++」
+- `_layouts/article.html`：記事ページの共通レイアウト
+- `_layouts/home.html`：トップページの共通レイアウト
+- `style.css`：サイト全体の見た目
+- `template.md`：新しい記事を作るときのひな形
+- `_config.yml`：Jekyllの設定
 
 ## VS Codeでの編集方法
 
 1. このリポジトリをクローンし、VS Codeでフォルダを開く
-2. 拡張機能「Live Server」を入れる
-3. `index.html` を開き、右下の「Go Live」または右クリックの「Open with Live Server」でプレビューする
-4. 文章を直すときは各HTMLファイル、見た目を直すときは `style.css` を編集する
-5. 新しい記事は `template.html` をコピーして、ファイル名と本文を変更する
-6. トップページの記事カードから新しい記事へリンクする
+2. 文章を直すときは各Markdownファイル（`.md`）、見た目を直すときは `style.css` を編集する
+3. 記事の先頭にある `title` / `lead` / `key1_title` などで、タイトルや冒頭のポイントを変更できる
+4. 新しい記事は `template.md` をコピーして、ファイル名と本文を変更する
+   - 例：`lldp.md` を作ると、公開URLは `lldp.html` になる
+5. トップページ `index.md` の記事カードから新しい記事へリンクする
+6. `main` にpushすると、GitHub PagesがMarkdownをHTMLへ変換して公開する
 
-## 公開方法
-
-GitHub Pages（Branch: `main` / `(root)`）で公開しています。`main` にpushすると、少し待ってから公開ページへ反映されます。
+図・表・カード・確認問題のような特殊な部分は、Markdownの中にHTMLをそのまま書いています。本文の段落はMarkdownで書けます。
