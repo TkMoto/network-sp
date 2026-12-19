@@ -6,12 +6,19 @@
 
 ## 記事
 
+### 第1章 ネットワーク基礎とOSI参照モデル
+
+- [ネットワークとは](https://tkmoto.github.io/network-sp/network.html)
+
+### 第3章 Ethernet LAN
+
 - [ルーターの仕組み](https://tkmoto.github.io/network-sp/router.html)
 - [PoE / PoE+ / PoE++](https://tkmoto.github.io/network-sp/poe.html)
 
 ## ファイル構成
 
 - `index.html`：トップページ
+- `network.html`：記事「ネットワークとは」
 - `router.html`：記事「ルーターの仕組み」
 - `poe.html`：記事「PoE / PoE+ / PoE++」
 - `style.css`：サイト全体の見た目（色・余白・カード・図など）
