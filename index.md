@@ -326,6 +326,17 @@
 - [サーバ基礎知識：フルバックアップ、差分・増分バックアップ](backup-types.html)
 - [システムの信頼性：フォールトトレランス、RASIS、MTBF/MTTR](system-reliability.html)
 
+## 第17章 IPテレフォニー
+
+- [IP電話](ip-telephony.html)
+- [IP電話 - 音声の符号化](voice-codec.html)
+- [IP電話 - RTPとは](rtp.html)
+- [IP電話 - SIPとは](sip.html)
+- [IP電話 - 呼量、呼損率、呼損率表、アーランの計算方法](erlang.html)
+- [IP電話 - QoS による音声品質の確保](voice-qos.html)
+- [IP電話 - QoS DiffServモデルの処理フロー](diffserv.html)
+- [IPテレフォニーシステムの構成、全体の理解](ip-telephony-system.html)
+
 ## このサイトについて
 
 - **1テーマずつ**：範囲を小さく区切り、1ページで理解できる形にします。

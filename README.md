@@ -258,6 +258,17 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [サーバ基礎知識：フルバックアップ、差分・増分バックアップ](https://tkmoto.github.io/network-sp/backup-types.html)
 - [システムの信頼性：フォールトトレランス、RASIS、MTBF/MTTR](https://tkmoto.github.io/network-sp/system-reliability.html)
 
+### 第17章 IPテレフォニー
+
+- [IP電話](https://tkmoto.github.io/network-sp/ip-telephony.html)
+- [IP電話 - 音声の符号化](https://tkmoto.github.io/network-sp/voice-codec.html)
+- [IP電話 - RTPとは](https://tkmoto.github.io/network-sp/rtp.html)
+- [IP電話 - SIPとは](https://tkmoto.github.io/network-sp/sip.html)
+- [IP電話 - 呼量、呼損率、呼損率表、アーランの計算方法](https://tkmoto.github.io/network-sp/erlang.html)
+- [IP電話 - QoS による音声品質の確保](https://tkmoto.github.io/network-sp/voice-qos.html)
+- [IP電話 - QoS DiffServモデルの処理フロー](https://tkmoto.github.io/network-sp/diffserv.html)
+- [IPテレフォニーシステムの構成、全体の理解](https://tkmoto.github.io/network-sp/ip-telephony-system.html)
+
 ## ファイル構成
 
 ```text
@@ -465,6 +476,14 @@ cluster-system.md  サーバ基礎知識：クラスタシステムとは
 raid.md  サーバ基礎知識：RAID0、RAID1、RAID5、RAID6、RAID10
 backup-types.md  サーバ基礎知識：フルバックアップ、差分・増分バックアップ
 system-reliability.md  システムの信頼性：フォールトトレランス、RASIS、MTBF/MTTR
+ip-telephony.md  IP電話
+voice-codec.md  IP電話 - 音声の符号化
+rtp.md  IP電話 - RTPとは
+sip.md  IP電話 - SIPとは
+erlang.md  IP電話 - 呼量、呼損率、呼損率表、アーランの計算方法
+voice-qos.md  IP電話 - QoS による音声品質の確保
+diffserv.md  IP電話 - QoS DiffServモデルの処理フロー
+ip-telephony-system.md  IPテレフォニーシステムの構成、全体の理解
 template.md   新しい記事のひな形
 ```
 
