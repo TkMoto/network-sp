@@ -85,6 +85,19 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [NAPT（IPマスカレード）の仕組み](https://tkmoto.github.io/network-sp/napt.html)
 - [IP Unnumbered（IPアンナンバード）とは](https://tkmoto.github.io/network-sp/ip-unnumbered.html)
 
+### 第6章 WANとインターネット
+
+- [WAN（Wide Area Network）とは](https://tkmoto.github.io/network-sp/wan.html)
+- [WANの基本構成とデバイス](https://tkmoto.github.io/network-sp/wan-devices.html)
+- [WAN回線の種類（専用線・PSTN・ISDN）](https://tkmoto.github.io/network-sp/wan-lines-1.html)
+- [WAN回線の種類（フレームリレー、ATM）](https://tkmoto.github.io/network-sp/wan-lines-2.html)
+- [WAN回線の種類（IP-VPN、広域イーサネット）](https://tkmoto.github.io/network-sp/wan-lines-3.html)
+- [HDLCとPPP](https://tkmoto.github.io/network-sp/hdlc-ppp.html)
+- [ADSLインターネット／CATVインターネット](https://tkmoto.github.io/network-sp/adsl-catv.html)
+- [FTTHインターネット](https://tkmoto.github.io/network-sp/ftth.html)
+- [PPPoEとは](https://tkmoto.github.io/network-sp/pppoe.html)
+- [IX（Internet Exchange）とは](https://tkmoto.github.io/network-sp/ix.html)
+
 ## ファイル構成
 
 ```text
@@ -152,6 +165,16 @@ nat.md  NATとは
 nat-operation.md  NATの仕組み
 napt.md  NAPT（IPマスカレード）の仕組み
 ip-unnumbered.md  IP Unnumbered（IPアンナンバード）とは
+wan.md  WAN（Wide Area Network）とは
+wan-devices.md  WANの基本構成とデバイス
+wan-lines-1.md  WAN回線の種類（専用線・PSTN・ISDN）
+wan-lines-2.md  WAN回線の種類（フレームリレー、ATM）
+wan-lines-3.md  WAN回線の種類（IP-VPN、広域イーサネット）
+hdlc-ppp.md  HDLCとPPP
+adsl-catv.md  ADSLインターネット／CATVインターネット
+ftth.md  FTTHインターネット
+pppoe.md  PPPoEとは
+ix.md  IX（Internet Exchange）とは
 template.md   新しい記事のひな形
 ```
 

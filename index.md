@@ -143,6 +143,29 @@
 - [IP Unnumbered（IPアンナンバード）とは](ip-unnumbered.html)
   - ポイントツーポイントでのアドレス節約
 
+## 第6章 WANとインターネット
+
+- [WAN（Wide Area Network）とは](wan.html)
+  - LANとの違いと事業者回線を使う理由
+- [WANの基本構成とデバイス](wan-devices.html)
+  - ONU、モデム、責任分界点など
+- [WAN回線の種類（専用線・PSTN・ISDN）](wan-lines-1.html)
+  - 帯域保証とダイヤルアップの時代
+- [WAN回線の種類（フレームリレー、ATM）](wan-lines-2.html)
+  - 仮想回線とセル中継
+- [WAN回線の種類（IP-VPN、広域イーサネット）](wan-lines-3.html)
+  - L3接続とL2接続の違い
+- [HDLCとPPP](hdlc-ppp.html)
+  - WANリンクのプロトコルと認証
+- [ADSLインターネット／CATVインターネット](adsl-catv.html)
+  - 電話線と同軸ケーブルを使う接続
+- [FTTHインターネット](ftth.html)
+  - 光ファイバとPON構成、IPoE
+- [PPPoEとは](pppoe.html)
+  - 認証・セッション管理とMTU 1492
+- [IX（Internet Exchange）とは](ix.html)
+  - ピアリングとトランジット
+
 ## このサイトについて
 
 - **1テーマずつ**：範囲を小さく区切り、1ページで理解できる形にします。
