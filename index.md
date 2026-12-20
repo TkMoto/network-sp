@@ -64,12 +64,34 @@
 
 ## 第3章 Ethernet LAN
 
+- [Ethernetとは](ethernet.html)
+  - LANの標準規格と、共有型からスイッチ中心への変化
+- [FastEthernet/GigabitEthernet/10GigabitEthernet](ethernet-speeds.html)
+  - 速度・規格・媒体・距離の比較
+- [マルチギガビットイーサネット](multi-gigabit.html)
+  - 2.5G/5Gで既存ケーブルを活かす考え方
+- [伝送メディア](transmission-media.html)
+  - 同軸・ツイストペア・光ファイバ・無線の特性
+- [LANケーブル](lan-cable.html)
+  - カテゴリと速度・距離、結線の種類
+- [イーサネットフレーム/MACアドレス](ethernet-frame.html)
+  - フレームの構成とMACアドレスの読み方
+- [CSMA/CD](csma-cd.html)
+  - 衝突を避けながら送る仕組み
+- [リピータ/ブリッジ/スイッチ/ルータ](network-devices.html)
+  - 機器ごとの動作層と役割の違い
+- [L2スイッチング](l2-switching.html)
+  - MACアドレステーブルの学習と転送
+- [半二重通信/全二重通信](duplex.html)
+  - 同時に送受信できるかどうかの違い
+- [LLDP](lldp.html)
+  - 隣接機器同士が情報を交換し、ネットワーク構成を把握する仕組み
 - [ルーターの仕組み](router.html)
   - 異なるネットワークへパケットを届ける流れと、IPアドレス・MACアドレスの変化
+- [PLC](plc.html)
+  - 電力線を使って通信する仕組み
 - [PoE / PoE+ / PoE++](poe.html)
   - LANケーブルで電力も届ける仕組みと、規格ごとの給電能力の違い
-- LLDP（準備中）
-  - 隣接機器同士が情報を交換し、ネットワーク構成を把握する仕組み
 
 ## このサイトについて
 

@@ -42,6 +42,18 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 
 ### 第3章 Ethernet LAN
 
+- [Ethernetとは](https://tkmoto.github.io/network-sp/ethernet.html)
+- [FastEthernet/GigabitEthernet/10GigabitEthernet](https://tkmoto.github.io/network-sp/ethernet-speeds.html)
+- [マルチギガビットイーサネット](https://tkmoto.github.io/network-sp/multi-gigabit.html)
+- [伝送メディア](https://tkmoto.github.io/network-sp/transmission-media.html)
+- [LANケーブル](https://tkmoto.github.io/network-sp/lan-cable.html)
+- [イーサネットフレーム/MACアドレス](https://tkmoto.github.io/network-sp/ethernet-frame.html)
+- [CSMA/CD](https://tkmoto.github.io/network-sp/csma-cd.html)
+- [リピータ/ブリッジ/スイッチ/ルータ](https://tkmoto.github.io/network-sp/network-devices.html)
+- [L2スイッチング](https://tkmoto.github.io/network-sp/l2-switching.html)
+- [半二重通信/全二重通信](https://tkmoto.github.io/network-sp/duplex.html)
+- [LLDP](https://tkmoto.github.io/network-sp/lldp.html)
+- [PLC](https://tkmoto.github.io/network-sp/plc.html)
 - [ルーターの仕組み](https://tkmoto.github.io/network-sp/router.html)
 - [PoE / PoE+ / PoE++](https://tkmoto.github.io/network-sp/poe.html)
 
@@ -76,6 +88,18 @@ ftp-tftp.md   FTP/TFTPとは
 snmp.md       SNMPとは
 ntp.md        NTPとは
 syslog.md     syslogとは
+ethernet.md  Ethernetとは
+ethernet-speeds.md  FastEthernet/GigabitEthernet/10GigabitEthernet
+multi-gigabit.md  マルチギガビットイーサネット
+transmission-media.md  伝送メディア
+lan-cable.md  LANケーブル
+ethernet-frame.md  イーサネットフレーム/MACアドレス
+csma-cd.md  CSMA/CD
+network-devices.md  リピータ/ブリッジ/スイッチ/ルータ
+l2-switching.md  L2スイッチング
+duplex.md  半二重通信/全二重通信
+lldp.md  LLDP
+plc.md  PLC
 router.md     ルーターの仕組み
 poe.md        PoE / PoE+ / PoE++
 template.md   新しい記事のひな形
