@@ -30,6 +30,15 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [UDPとは](https://tkmoto.github.io/network-sp/udp.html)
 - [DHCPとは](https://tkmoto.github.io/network-sp/dhcp.html)
 - [DNSとは](https://tkmoto.github.io/network-sp/dns.html)
+- [HTTPとは](https://tkmoto.github.io/network-sp/http.html)
+- [CGIとは](https://tkmoto.github.io/network-sp/cgi.html)
+- [Cookieとは](https://tkmoto.github.io/network-sp/cookie.html)
+- [SMTP/POPとは、メールサーバとは](https://tkmoto.github.io/network-sp/smtp-pop.html)
+- [Telnet/SSHとは](https://tkmoto.github.io/network-sp/telnet-ssh.html)
+- [FTP/TFTPとは](https://tkmoto.github.io/network-sp/ftp-tftp.html)
+- [SNMPとは](https://tkmoto.github.io/network-sp/snmp.html)
+- [NTPとは](https://tkmoto.github.io/network-sp/ntp.html)
+- [syslogとは](https://tkmoto.github.io/network-sp/syslog.html)
 
 ### 第3章 Ethernet LAN
 
@@ -58,6 +67,15 @@ tcp.md        TCPとは
 udp.md        UDPとは
 dhcp.md       DHCPとは
 dns.md        DNSとは
+http.md       HTTPとは
+cgi.md        CGIとは
+cookie.md     Cookieとは
+smtp-pop.md   SMTP/POPとは、メールサーバとは
+telnet-ssh.md Telnet/SSHとは
+ftp-tftp.md   FTP/TFTPとは
+snmp.md       SNMPとは
+ntp.md        NTPとは
+syslog.md     syslogとは
 router.md     ルーターの仕組み
 poe.md        PoE / PoE+ / PoE++
 template.md   新しい記事のひな形
