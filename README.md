@@ -15,6 +15,9 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [ネットワークトポロジー](https://tkmoto.github.io/network-sp/topology.html)
 - [プロトコル](https://tkmoto.github.io/network-sp/protocol.html)
 - [OSI参照モデル](https://tkmoto.github.io/network-sp/osi.html)
+- [2進数と10進数の変換](https://tkmoto.github.io/network-sp/binary-decimal.html)
+- [2進数と16進数の変換](https://tkmoto.github.io/network-sp/binary-hex.html)
+- [ユニキャスト/マルチキャスト/ブロードキャスト](https://tkmoto.github.io/network-sp/unicast-multicast-broadcast.html)
 
 ### 第3章 Ethernet LAN
 
@@ -31,6 +34,9 @@ storage.md    ネットワークストレージ
 topology.md   ネットワークトポロジー
 protocol.md   プロトコル
 osi.md        OSI参照モデル
+binary-decimal.md  2進数と10進数の変換
+binary-hex.md      2進数と16進数の変換
+unicast-multicast-broadcast.md  ユニキャスト/マルチキャスト/ブロードキャスト
 router.md     ルーターの仕組み
 poe.md        PoE / PoE+ / PoE++
 template.md   新しい記事のひな形

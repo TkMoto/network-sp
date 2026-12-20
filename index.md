@@ -16,6 +16,12 @@
   - 通信の約束ごとと、HTTP・TCP・IP・Ethernetの役割分担
 - [OSI参照モデル](osi.html)
   - 通信を7階層に分ける考え方、カプセル化、PDU
+- [2進数と10進数の変換](binary-decimal.html)
+  - IPアドレスを理解するための2進数と10進数の変換
+- [2進数と16進数の変換](binary-hex.html)
+  - MACアドレスやIPv6で使う16進数との変換
+- [ユニキャスト/マルチキャスト/ブロードキャスト](unicast-multicast-broadcast.html)
+  - 通信相手の数による3つの方式と届く範囲
 
 ## 第3章 Ethernet LAN
 
