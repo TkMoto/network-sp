@@ -188,6 +188,14 @@
 - [NW仮想化技術 - VRFとは](vrf.html)
 - [NW仮想化技術 - VPLSとは](vpls.html)
 
+## 第8章 ディスタンスベクタルーティング
+
+- [ディスタンスベクタルーティングプロトコル - 動作](distance-vector-operation.html)
+- [ディスタンスベクタルーティングプロトコル - 問題点](distance-vector-problems.html)
+- [ディスタンスベクタルーティングプロトコル - 機能](distance-vector-features.html)
+- [ディスタンスベクタルーティングプロトコル - 機能 2](distance-vector-features-2.html)
+- [ディスタンスベクタルーティングプロトコル - タイマー](distance-vector-timers.html)
+
 ## このサイトについて
 
 - **1テーマずつ**：範囲を小さく区切り、1ページで理解できる形にします。

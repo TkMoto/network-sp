@@ -120,6 +120,14 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [NW仮想化技術 - VRFとは](https://tkmoto.github.io/network-sp/vrf.html)
 - [NW仮想化技術 - VPLSとは](https://tkmoto.github.io/network-sp/vpls.html)
 
+### 第8章 ディスタンスベクタルーティング
+
+- [ディスタンスベクタルーティングプロトコル - 動作](https://tkmoto.github.io/network-sp/distance-vector-operation.html)
+- [ディスタンスベクタルーティングプロトコル - 問題点](https://tkmoto.github.io/network-sp/distance-vector-problems.html)
+- [ディスタンスベクタルーティングプロトコル - 機能](https://tkmoto.github.io/network-sp/distance-vector-features.html)
+- [ディスタンスベクタルーティングプロトコル - 機能 2](https://tkmoto.github.io/network-sp/distance-vector-features-2.html)
+- [ディスタンスベクタルーティングプロトコル - タイマー](https://tkmoto.github.io/network-sp/distance-vector-timers.html)
+
 ## ファイル構成
 
 ```text
@@ -216,6 +224,11 @@ bgp-path-attributes.md  BGP - パス属性（パスアトリビュート）の�
 bgp-complete-guide.md  BGP完全解説：ベストパス選定の流れ
 vrf.md  NW仮想化技術 - VRFとは
 vpls.md  NW仮想化技術 - VPLSとは
+distance-vector-operation.md  ディスタンスベクタルーティングプロトコル - 動作
+distance-vector-problems.md  ディスタンスベクタルーティングプロトコル - 問題点
+distance-vector-features.md  ディスタンスベクタルーティングプロトコル - 機能
+distance-vector-features-2.md  ディスタンスベクタルーティングプロトコル - 機能 2
+distance-vector-timers.md  ディスタンスベクタルーティングプロトコル - タイマー
 template.md   新しい記事のひな形
 ```
 
