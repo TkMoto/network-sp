@@ -128,6 +128,19 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [ディスタンスベクタルーティングプロトコル - 機能 2](https://tkmoto.github.io/network-sp/distance-vector-features-2.html)
 - [ディスタンスベクタルーティングプロトコル - タイマー](https://tkmoto.github.io/network-sp/distance-vector-timers.html)
 
+### 第9章 リンクステートルーティング
+
+- [リンクステートルーティングプロトコルとは](https://tkmoto.github.io/network-sp/link-state-routing.html)
+- [OSPF - 基本動作](https://tkmoto.github.io/network-sp/ospf-basic-operation.html)
+- [OSPF - トポロジ変更時の動作](https://tkmoto.github.io/network-sp/ospf-topology-change.html)
+- [OSPF - エリアとは、ABR/ASBRとは](https://tkmoto.github.io/network-sp/ospf-area-abr-asbr.html)
+- [OSPF - パケットフォーマット、5種類のパケット](https://tkmoto.github.io/network-sp/ospf-packets.html)
+- [OSPF - ネイバー関係、アジャセンシー関係](https://tkmoto.github.io/network-sp/ospf-neighbor-adjacency.html)
+- [OSPF - DR/BDR](https://tkmoto.github.io/network-sp/ospf-dr-bdr.html)
+- [OSPF - LSA Type 1、2、3](https://tkmoto.github.io/network-sp/ospf-lsa-type-1-2-3.html)
+- [OSPF - LSA Type 4、5、7](https://tkmoto.github.io/network-sp/ospf-lsa-type-4-5-7.html)
+- [OSPF - 仮想リンク（バーチャルリンク）とは](https://tkmoto.github.io/network-sp/ospf-virtual-link.html)
+
 ## ファイル構成
 
 ```text
@@ -229,6 +242,16 @@ distance-vector-problems.md  ディスタンスベクタルーティングプロ
 distance-vector-features.md  ディスタンスベクタルーティングプロトコル - 機能
 distance-vector-features-2.md  ディスタンスベクタルーティングプロトコル - 機能 2
 distance-vector-timers.md  ディスタンスベクタルーティングプロトコル - タイマー
+link-state-routing.md  リンクステートルーティングプロトコルとは
+ospf-basic-operation.md  OSPF - 基本動作
+ospf-topology-change.md  OSPF - トポロジ変更時の動作
+ospf-area-abr-asbr.md  OSPF - エリアとは、ABR/ASBRとは
+ospf-packets.md  OSPF - パケットフォーマット、5種類のパケット
+ospf-neighbor-adjacency.md  OSPF - ネイバー関係、アジャセンシー関係
+ospf-dr-bdr.md  OSPF - DR/BDR
+ospf-lsa-type-1-2-3.md  OSPF - LSA Type 1、2、3
+ospf-lsa-type-4-5-7.md  OSPF - LSA Type 4、5、7
+ospf-virtual-link.md  OSPF - 仮想リンク（バーチャルリンク）とは
 template.md   新しい記事のひな形
 ```
 
