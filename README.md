@@ -98,6 +98,28 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [PPPoEとは](https://tkmoto.github.io/network-sp/pppoe.html)
 - [IX（Internet Exchange）とは](https://tkmoto.github.io/network-sp/ix.html)
 
+### 第7章 ルーティング
+
+- [ルーティングとは](https://tkmoto.github.io/network-sp/routing.html)
+- [ルーティングテーブルの見方](https://tkmoto.github.io/network-sp/routing-table.html)
+- [スタティックルーティング](https://tkmoto.github.io/network-sp/static-routing.html)
+- [ダイナミックルーティング（概要）](https://tkmoto.github.io/network-sp/dynamic-routing-overview.html)
+- [ダイナミックルーティング（詳細）](https://tkmoto.github.io/network-sp/dynamic-routing-detail.html)
+- [ルーティング - ADとは](https://tkmoto.github.io/network-sp/administrative-distance.html)
+- [ルーティング - メトリックとは](https://tkmoto.github.io/network-sp/routing-metric.html)
+- [フローティングスタティックルートとは](https://tkmoto.github.io/network-sp/floating-static-route.html)
+- [ECMPとは](https://tkmoto.github.io/network-sp/ecmp.html)
+- [デフォルトゲートウェイの冗長化](https://tkmoto.github.io/network-sp/default-gateway-redundancy.html)
+- [VRRPとは　HSRP/VRRP/GLBP比較](https://tkmoto.github.io/network-sp/vrrp-hsrp-glbp.html)
+- [ICMPリダイレクトとは](https://tkmoto.github.io/network-sp/icmp-redirect.html)
+- [Proxy ARP（プロキシARP）とは](https://tkmoto.github.io/network-sp/proxy-arp.html)
+- [BGPとは](https://tkmoto.github.io/network-sp/bgp.html)
+- [BGP - スタブAS、トランジットAS、ノントランジットAS](https://tkmoto.github.io/network-sp/bgp-as-types.html)
+- [BGP - パス属性（パスアトリビュート）の一覧](https://tkmoto.github.io/network-sp/bgp-path-attributes.html)
+- [BGP完全解説：ベストパス選定の流れ](https://tkmoto.github.io/network-sp/bgp-complete-guide.html)
+- [NW仮想化技術 - VRFとは](https://tkmoto.github.io/network-sp/vrf.html)
+- [NW仮想化技術 - VPLSとは](https://tkmoto.github.io/network-sp/vpls.html)
+
 ## ファイル構成
 
 ```text
@@ -175,6 +197,25 @@ adsl-catv.md  ADSLインターネット／CATVインターネット
 ftth.md  FTTHインターネット
 pppoe.md  PPPoEとは
 ix.md  IX（Internet Exchange）とは
+routing.md  ルーティングとは
+routing-table.md  ルーティングテーブルの見方
+static-routing.md  スタティックルーティング
+dynamic-routing-overview.md  ダイナミックルーティング（概要）
+dynamic-routing-detail.md  ダイナミックルーティング（詳細）
+administrative-distance.md  ルーティング - ADとは
+routing-metric.md  ルーティング - メトリックとは
+floating-static-route.md  フローティングスタティックルートとは
+ecmp.md  ECMPとは
+default-gateway-redundancy.md  デフォルトゲートウェイの冗長化
+vrrp-hsrp-glbp.md  VRRPとは　HSRP/VRRP/GLBP比較
+icmp-redirect.md  ICMPリダイレクトとは
+proxy-arp.md  Proxy ARP（プロキシARP）とは
+bgp.md  BGPとは
+bgp-as-types.md  BGP - スタブAS、トランジットAS、ノントランジットAS
+bgp-path-attributes.md  BGP - パス属性（パスアトリビュート）の一覧
+bgp-complete-guide.md  BGP完全解説：ベストパス選定の流れ
+vrf.md  NW仮想化技術 - VRFとは
+vpls.md  NW仮想化技術 - VPLSとは
 template.md   新しい記事のひな形
 ```
 
