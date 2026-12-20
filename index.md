@@ -285,6 +285,21 @@
 - [IEEE802.11ax（Wi-Fi 6 / Wi-Fi 6E）とは](ieee80211ax.html)
 - [デュアルバンド、トライバンド、クアッドバンドとは](dual-tri-quad-band.html)
 
+## 第14章 負荷分散技術
+
+- [ロードバランサとは、DNSラウンドロビンとは](load-balancer-dns-round-robin.html)
+- [ロードバランサ＋DNSラウンドロビンの組合せ](load-balancer-dns-combination.html)
+- [ロードバランサ＋DNSラウンドロビン＋回線負荷分散](load-balancer-line-balancing.html)
+- [ロードバランシングの種類](load-balancing-methods.html)
+- [パーシステンスの種類](persistence.html)
+- [モニターの種類](health-monitor.html)
+- [基本構成、IPアドレス割当、アドレス変換内容](load-balancer-basic-config.html)
+- [ロードバランサ - ワンアーム構成とは](one-arm.html)
+- [ロードバランサ - XFF（X-Forwarded-For）とは](xff.html)
+- [ロードバランサ - DSR（Direct Server Return）](dsr.html)
+- [広域負荷分散 - GSLBとは](gslb.html)
+- [CDN（Contents Delivery Network）とは](cdn.html)
+
 ## このサイトについて
 
 - **1テーマずつ**：範囲を小さく区切り、1ページで理解できる形にします。

@@ -217,6 +217,21 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [IEEE802.11ax（Wi-Fi 6 / Wi-Fi 6E）とは](https://tkmoto.github.io/network-sp/ieee80211ax.html)
 - [デュアルバンド、トライバンド、クアッドバンドとは](https://tkmoto.github.io/network-sp/dual-tri-quad-band.html)
 
+### 第14章 負荷分散技術
+
+- [ロードバランサとは、DNSラウンドロビンとは](https://tkmoto.github.io/network-sp/load-balancer-dns-round-robin.html)
+- [ロードバランサ＋DNSラウンドロビンの組合せ](https://tkmoto.github.io/network-sp/load-balancer-dns-combination.html)
+- [ロードバランサ＋DNSラウンドロビン＋回線負荷分散](https://tkmoto.github.io/network-sp/load-balancer-line-balancing.html)
+- [ロードバランシングの種類](https://tkmoto.github.io/network-sp/load-balancing-methods.html)
+- [パーシステンスの種類](https://tkmoto.github.io/network-sp/persistence.html)
+- [モニターの種類](https://tkmoto.github.io/network-sp/health-monitor.html)
+- [基本構成、IPアドレス割当、アドレス変換内容](https://tkmoto.github.io/network-sp/load-balancer-basic-config.html)
+- [ロードバランサ - ワンアーム構成とは](https://tkmoto.github.io/network-sp/one-arm.html)
+- [ロードバランサ - XFF（X-Forwarded-For）とは](https://tkmoto.github.io/network-sp/xff.html)
+- [ロードバランサ - DSR（Direct Server Return）](https://tkmoto.github.io/network-sp/dsr.html)
+- [広域負荷分散 - GSLBとは](https://tkmoto.github.io/network-sp/gslb.html)
+- [CDN（Contents Delivery Network）とは](https://tkmoto.github.io/network-sp/cdn.html)
+
 ## ファイル構成
 
 ```text
@@ -392,6 +407,18 @@ nfc.md  無線技術 - NFCとは
 ieee80211ac.md  IEEE802.11ac（Wi-Fi 5）とは
 ieee80211ax.md  IEEE802.11ax（Wi-Fi 6 / Wi-Fi 6E）とは
 dual-tri-quad-band.md  デュアルバンド、トライバンド、クアッドバンドとは
+load-balancer-dns-round-robin.md  ロードバランサとは、DNSラウンドロビンとは
+load-balancer-dns-combination.md  ロードバランサ＋DNSラウンドロビンの組合せ
+load-balancer-line-balancing.md  ロードバランサ＋DNSラウンドロビン＋回線負荷分散
+load-balancing-methods.md  ロードバランシングの種類
+persistence.md  パーシステンスの種類
+health-monitor.md  モニターの種類
+load-balancer-basic-config.md  基本構成、IPアドレス割当、アドレス変換内容
+one-arm.md  ロードバランサ - ワンアーム構成とは
+xff.md  ロードバランサ - XFF（X-Forwarded-For）とは
+dsr.md  ロードバランサ - DSR（Direct Server Return）
+gslb.md  広域負荷分散 - GSLBとは
+cdn.md  CDN（Contents Delivery Network）とは
 template.md   新しい記事のひな形
 ```
 
