@@ -356,6 +356,23 @@
 - [マルチキャスト - RPFチェックとは](rpf-check.html)
 - [マルチキャスト - SSM（Source Specific Multicast）とは](ssm.html)
 
+## 第19章 仮想化技術
+
+- [サーバ仮想化 - 仮想化とは](server-virtualization.html)
+- [サーバ仮想化 - 仮想サーバのネットワーク接続](virtual-server-network.html)
+- [サーバ仮想化 - ハイパーバイザー型とコンテナ型の違い](hypervisor-container.html)
+- [VDI（デスクトップ仮想化）とは](vdi.html)
+- [VXLANとは、EVPN/VXLANとは](vxlan-evpn.html)
+- [クラウドとは、SaaS、PaaS、IaaSとは](cloud-saas-paas-iaas.html)
+- [IoT（Internet of Things：モノのインターネット）とは](iot.html)
+- [ネットワーク仮想化 - SDN](sdn.html)
+- [ネットワーク仮想化 - SDN - ホップバイホップ、オーバーレイ](sdn-hop-by-hop-overlay.html)
+- [ネットワーク仮想化 - SDN - OpenFlowとは](openflow.html)
+- [ネットワーク仮想化 - NFV (Network Functions Virtualization)](nfv.html)
+- [ネットワーク自動化とプログラマビリティ - REST APIとは](rest-api.html)
+- [ネットワーク自動化とプログラマビリティ - Ansible/Puppet/Chef](ansible-puppet-chef.html)
+- [SD-WANとは](sd-wan.html)
+
 ## このサイトについて
 
 - **1テーマずつ**：範囲を小さく区切り、1ページで理解できる形にします。

@@ -288,6 +288,23 @@ GitHub Pages標準のJekyllと既製テーマ（jekyll-theme-minimal）を使い
 - [マルチキャスト - RPFチェックとは](https://tkmoto.github.io/network-sp/rpf-check.html)
 - [マルチキャスト - SSM（Source Specific Multicast）とは](https://tkmoto.github.io/network-sp/ssm.html)
 
+### 第19章 仮想化技術
+
+- [サーバ仮想化 - 仮想化とは](https://tkmoto.github.io/network-sp/server-virtualization.html)
+- [サーバ仮想化 - 仮想サーバのネットワーク接続](https://tkmoto.github.io/network-sp/virtual-server-network.html)
+- [サーバ仮想化 - ハイパーバイザー型とコンテナ型の違い](https://tkmoto.github.io/network-sp/hypervisor-container.html)
+- [VDI（デスクトップ仮想化）とは](https://tkmoto.github.io/network-sp/vdi.html)
+- [VXLANとは、EVPN/VXLANとは](https://tkmoto.github.io/network-sp/vxlan-evpn.html)
+- [クラウドとは、SaaS、PaaS、IaaSとは](https://tkmoto.github.io/network-sp/cloud-saas-paas-iaas.html)
+- [IoT（Internet of Things：モノのインターネット）とは](https://tkmoto.github.io/network-sp/iot.html)
+- [ネットワーク仮想化 - SDN](https://tkmoto.github.io/network-sp/sdn.html)
+- [ネットワーク仮想化 - SDN - ホップバイホップ、オーバーレイ](https://tkmoto.github.io/network-sp/sdn-hop-by-hop-overlay.html)
+- [ネットワーク仮想化 - SDN - OpenFlowとは](https://tkmoto.github.io/network-sp/openflow.html)
+- [ネットワーク仮想化 - NFV (Network Functions Virtualization)](https://tkmoto.github.io/network-sp/nfv.html)
+- [ネットワーク自動化とプログラマビリティ - REST APIとは](https://tkmoto.github.io/network-sp/rest-api.html)
+- [ネットワーク自動化とプログラマビリティ - Ansible/Puppet/Chef](https://tkmoto.github.io/network-sp/ansible-puppet-chef.html)
+- [SD-WANとは](https://tkmoto.github.io/network-sp/sd-wan.html)
+
 ## ファイル構成
 
 ```text
@@ -519,6 +536,20 @@ distribution-tree.md  マルチキャスト - ディストリビューション�
 multicast-routing.md  マルチキャスト - ルーティングプロトコル
 rpf-check.md  マルチキャスト - RPFチェックとは
 ssm.md  マルチキャスト - SSM（Source Specific Multicast）とは
+server-virtualization.md  サーバ仮想化 - 仮想化とは
+virtual-server-network.md  サーバ仮想化 - 仮想サーバのネットワーク接続
+hypervisor-container.md  サーバ仮想化 - ハイパーバイザー型とコンテナ型の違い
+vdi.md  VDI（デスクトップ仮想化）とは
+vxlan-evpn.md  VXLANとは、EVPN/VXLANとは
+cloud-saas-paas-iaas.md  クラウドとは、SaaS、PaaS、IaaSとは
+iot.md  IoT（Internet of Things：モノのインターネット）とは
+sdn.md  ネットワーク仮想化 - SDN
+sdn-hop-by-hop-overlay.md  ネットワーク仮想化 - SDN - ホップバイホップ、オーバーレイ
+openflow.md  ネットワーク仮想化 - SDN - OpenFlowとは
+nfv.md  ネットワーク仮想化 - NFV (Network Functions Virtualization)
+rest-api.md  ネットワーク自動化とプログラマビリティ - REST APIとは
+ansible-puppet-chef.md  ネットワーク自動化とプログラマビリティ - Ansible/Puppet/Chef
+sd-wan.md  SD-WANとは
 template.md   新しい記事のひな形
 ```
 
