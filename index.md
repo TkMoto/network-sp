@@ -93,6 +93,33 @@
 - [PoE / PoE+ / PoE++](poe.html)
   - LANケーブルで電力も届ける仕組みと、規格ごとの給電能力の違い
 
+## 第4章 VLANとスパニングツリー
+
+- [VLANの概要](vlan.html)
+  - ネットワークを論理的に分ける考え方
+- [VLANのアクセスポートとトランクポート](vlan-trunk.html)
+  - IEEE 802.1Qタグとポートの役割
+- [IEEE802.1Q トンネリング（Q-in-Q）とは](q-in-q.html)
+  - 二重タグでVLANを透過させる仕組み
+- [STP - スパニングツリープロトコルの概要](stp-overview.html)
+  - ループを防ぐ考え方と全体像
+- [STP - スパニングツリープロトコルの動作](stp-operation.html)
+  - BPDUとポート選出の基準
+- [STP - スパニングツリープロトコルのポート状態](stp-port-states.html)
+  - 5つの状態とタイマー、収束時間
+- [STP - CST、PVSTとは](cst-pvst.html)
+  - 全VLAN共通か、VLANごとか
+- [RSTP（IEEE 802.1W）とは](rstp.html)
+  - 高速に収束する改良版STP
+- [MSTP（IEEE 802.1s）とは](mstp.html)
+  - 複数VLANをまとめて扱うSTP
+- [リンクアグリゲーションとは](link-aggregation.html)
+  - 複数回線を束ねる仕組みとLACP
+- [チーミングとは](teaming.html)
+  - サーバ側NICの冗長化
+- [スタックとは](stack.html)
+  - 複数スイッチを1台として管理する
+
 ## このサイトについて
 
 - **1テーマずつ**：範囲を小さく区切り、1ページで理解できる形にします。
